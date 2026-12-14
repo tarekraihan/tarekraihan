@@ -5,8 +5,6 @@
 
 <p align='center'>
 
-![visitors](https://visitor-badge.glitch.me/badge?page_id=https://github.com/tarekraihan.https://github.com/tarekraihan)
-
 </p>
 <div size='20px'> Hey there! My name is Zia Uddin Muhammad Tarek, and I'm a software engineer with 8 years of experience. My expertise lies in technologies such as Reactjs, Nodejs, Mysql, php, and Javascript. I've got a solid understanding of software development principles and best practices, and I'm confident in my ability to work both independently and as part of a team. Over the years, I've designed, developed, and deployed high-quality software solutions that meet the needs of clients and end-users. I'm passionate about what I do and always strive to deliver exceptional results. If you're looking for someone to join your software development team or project, I believe I would be a valuable asset. Thank You for taking the time to view my GitHub Profile :smile: 
 </div>
@@ -15,7 +13,7 @@
 <img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
 
-- 🔭 Working on My Blog, Github Project
+- 🔭 Working on <a href='https://tarekzia.bd' >My Profile </a>, Agro ERP and some wordpress plugins
 
 - 🌱 Learning Data Science,AWS,Data Engineering 
 
