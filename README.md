@@ -13,7 +13,7 @@
 <img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
 
-- 🔭 Working on <a href='https://tarekzia.bd' >My Profile </a>, Agro ERP and some wordpress plugins
+- 🔭 Working on <a href='https://tarekzia.bd' target='_blank' >My Profile </a>, Agro ERP and some wordpress plugins
 
 - 🌱 Learning Data Science,AWS,Data Engineering 
 
